@@ -1,0 +1,72 @@
+{
+    "name": "mohamedhekal/shipbridge-yurtici",
+    "description": "Yurtiçi Kargo carrier driver for ShipBridge (Turkey)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "shipping",
+        "shipbridge",
+        "carrier",
+        "yurtici",
+        "yurtici-kargo",
+        "turkey",
+        "courier",
+        "cod",
+        "soap"
+    ],
+    "authors": [
+        {
+            "name": "Mohamed Hekal"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-soap": "*",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0",
+        "mohamedhekal/shipbridge": "^0.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0",
+        "pestphp/pest-plugin-laravel": "^3.0",
+        "laravel/pint": "^1.18",
+        "phpstan/phpstan": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hekal\\ShipBridge\\Yurtici\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hekal\\ShipBridge\\Yurtici\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Hekal\\ShipBridge\\Yurtici\\YurticiServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "analyse": "phpstan analyse --memory-limit=512M",
+        "format": "pint"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "homepage": "https://github.com/mohamedhekal/shipbridge-yurtici",
+    "support": {
+        "issues": "https://github.com/mohamedhekal/shipbridge-yurtici/issues",
+        "source": "https://github.com/mohamedhekal/shipbridge-yurtici"
+    }
+}
